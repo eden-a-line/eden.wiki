@@ -1,0 +1,32 @@
+{| class="wikitable" align="right" style="margin-left: 15px; width: 300px;"
+|+ '''프로젝트 이름'''
+|-
+| colspan="2" align="center" | [[File:https://github.com/user-attachments/assets/실제이미지ID|100%]]
+|-
+! style="background-color: #21262d; color: white; width: 30%;" | 개발 기간
+| 2026.01 ~ 진행 중
+|-
+! style="background-color: #21262d; color: white;" | 주요 언어
+| Python, React
+|}
+
+__TOC__
+
+== 1. 개요 ==
+이곳은 프로젝트 개요를 작성하는 공간입니다. MediaWiki 문법을 사용하여 나무위키와 유사한 형태로 문서를 작성할 수 있습니다.
+
+== 2. 특징 ==
+프로젝트의 주요 특징을 설명합니다.
+
+=== 2.1. 디자인 ===
+나무위키 스타일 디자인 설명과 레이아웃 구성에 대한 내용입니다.
+
+=== 2.2. 기능 ===
+프로젝트에서 제공하는 핵심 기능들을 작성합니다.
+
+== 3. 사용 방법 ==
+프로젝트를 실행하는 단계는 다음과 같습니다.
+
+* 1단계: 저장소를 클론합니다.
+* 2단계: 패키지를 설치합니다.
+* 3단계: 실행합니다.
